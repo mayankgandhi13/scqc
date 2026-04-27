@@ -21,6 +21,8 @@ Tested with the [PBMC 3k dataset](https://www.10xgenomics.com/datasets/3-k-pb-ms
 
 ## Results on PBMC 3k
 
+![QC Summary](data/qc_histograms.png)
+
 - Total cells: 2,700
 - Passing QC: 2,699
 - Doublets flagged: 235 (8.7%)
