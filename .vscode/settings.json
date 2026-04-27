@@ -1,0 +1,8 @@
+{
+  // Show spaces, tabs and full-width whitespace characters in the editor
+  "editor.renderWhitespace": "all",
+  // Also render control characters (e.g. \t, \n markers)
+  "editor.renderControlCharacters": true,
+  // Show indent guides which can help visualizing leading whitespace
+  "editor.guides.indentation": true
+}
