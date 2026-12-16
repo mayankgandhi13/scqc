@@ -1,3 +1,7 @@
 target/
 data/filtered_gene_bc_matrices/
 data/pbmc3k.tar.gz
+results/
+work/
+.nextflow/
+.nextflow.log*
